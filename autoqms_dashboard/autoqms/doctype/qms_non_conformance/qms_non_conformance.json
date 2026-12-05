@@ -1,0 +1,194 @@
+{
+ "actions": [],
+ "allow_rename": 0,
+ "autoname": "field:ncr_code",
+ "creation": "2026-12-05 10:00:00.000000",
+ "doctype": "DocType",
+ "engine": "InnoDB",
+ "field_order": [
+  "section_summary",
+  "ncr_code",
+  "title",
+  "severity",
+  "category",
+  "status",
+  "column_break_tracking",
+  "department",
+  "assigned_to_name",
+  "reported_date",
+  "due_date",
+  "closed_date",
+  "section_capa",
+  "root_cause",
+  "capa_action",
+  "section_links",
+  "linked_inspection",
+  "external_id"
+ ],
+ "fields": [
+  {
+   "fieldname": "section_summary",
+   "fieldtype": "Section Break",
+   "label": "Non-Conformance Details"
+  },
+  {
+   "fieldname": "ncr_code",
+   "fieldtype": "Data",
+   "in_list_view": 1,
+   "label": "NCR Code",
+   "reqd": 1,
+   "unique": 1
+  },
+  {
+   "fieldname": "title",
+   "fieldtype": "Data",
+   "in_list_view": 1,
+   "label": "Title",
+   "reqd": 1
+  },
+  {
+   "default": "Major",
+   "fieldname": "severity",
+   "fieldtype": "Select",
+   "in_list_view": 1,
+   "in_standard_filter": 1,
+   "label": "Severity",
+   "options": "Critical\nMajor\nMinor",
+   "reqd": 1
+  },
+  {
+   "default": "Process Deviation",
+   "fieldname": "category",
+   "fieldtype": "Select",
+   "in_standard_filter": 1,
+   "label": "Category",
+   "options": "Material Defect\nProcess Deviation\nEquipment\nDocumentation\nSupplier",
+   "reqd": 1
+  },
+  {
+   "default": "Open",
+   "fieldname": "status",
+   "fieldtype": "Select",
+   "in_list_view": 1,
+   "in_standard_filter": 1,
+   "label": "Status",
+   "options": "Open\nIn Progress\nVerification\nClosed\nOverdue",
+   "reqd": 1
+  },
+  {
+   "fieldname": "column_break_tracking",
+   "fieldtype": "Column Break"
+  },
+  {
+   "default": "Production",
+   "fieldname": "department",
+   "fieldtype": "Data",
+   "in_list_view": 1,
+   "in_standard_filter": 1,
+   "label": "Department",
+   "reqd": 1
+  },
+  {
+   "fieldname": "assigned_to_name",
+   "fieldtype": "Data",
+   "label": "Owner / Assignee"
+  },
+  {
+   "default": "Today",
+   "fieldname": "reported_date",
+   "fieldtype": "Date",
+   "label": "Reported Date",
+   "reqd": 1
+  },
+  {
+   "fieldname": "due_date",
+   "fieldtype": "Date",
+   "in_list_view": 1,
+   "label": "CAPA Due Date"
+  },
+  {
+   "fieldname": "closed_date",
+   "fieldtype": "Date",
+   "label": "Closed Date"
+  },
+  {
+   "fieldname": "section_capa",
+   "fieldtype": "Section Break",
+   "label": "Root Cause & CAPA"
+  },
+  {
+   "fieldname": "root_cause",
+   "fieldtype": "Small Text",
+   "label": "Root Cause Analysis"
+  },
+  {
+   "fieldname": "capa_action",
+   "fieldtype": "Small Text",
+   "label": "Corrective / Preventive Action (CAPA)"
+  },
+  {
+   "fieldname": "section_links",
+   "fieldtype": "Section Break",
+   "label": "References"
+  },
+  {
+   "fieldname": "linked_inspection",
+   "fieldtype": "Link",
+   "label": "Linked Inspection",
+   "options": "QMS Inspection"
+  },
+  {
+   "description": "Optional unique identifier from the external Node.js/Express AUTOQMS backend.",
+   "fieldname": "external_id",
+   "fieldtype": "Data",
+   "label": "External Reference ID",
+   "unique": 1
+  }
+ ],
+ "index_web_pages_for_search": 1,
+ "links": [],
+ "modified": "2026-12-05 10:00:00.000000",
+ "modified_by": "Administrator",
+ "module": "AUTOQMS",
+ "name": "QMS Non Conformance",
+ "naming_rule": "By fieldname",
+ "owner": "Administrator",
+ "permissions": [
+  {
+   "create": 1,
+   "delete": 1,
+   "email": 1,
+   "export": 1,
+   "print": 1,
+   "read": 1,
+   "report": 1,
+   "role": "System Manager",
+   "share": 1,
+   "write": 1
+  }
+ ],
+ "sort_field": "reported_date",
+ "sort_order": "DESC",
+ "states": [
+  {
+   "color": "Red",
+   "title": "Overdue"
+  },
+  {
+   "color": "Orange",
+   "title": "Open"
+  },
+  {
+   "color": "Blue",
+   "title": "In Progress"
+  },
+  {
+   "color": "Purple",
+   "title": "Verification"
+  },
+  {
+   "color": "Green",
+   "title": "Closed"
+  }
+ ]
+}

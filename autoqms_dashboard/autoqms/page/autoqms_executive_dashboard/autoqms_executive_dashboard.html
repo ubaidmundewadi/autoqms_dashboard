@@ -1,0 +1,49 @@
+<div class="autoqms-dashboard-root">
+	<div class="autoqms-banner">
+		<div>
+			<div class="autoqms-banner-title">AUTOQMS Quality Control Center</div>
+			<div class="autoqms-banner-subtitle">
+				Standalone Frappe v16 Dashboard &middot; Ready for future Node.js 24.19 / Express API sync
+			</div>
+		</div>
+		<span class="autoqms-mode-pill" id="autoqms-mode-pill">Standalone Local Mode</span>
+	</div>
+
+	<div class="autoqms-kpi-grid" id="autoqms-kpi-grid">
+		<!-- KPI cards populated dynamically -->
+	</div>
+
+	<div class="autoqms-charts-grid">
+		<div class="autoqms-panel">
+			<div class="autoqms-panel-header">
+				<h4>Inspections by Status</h4>
+				<span class="text-muted small">Quality gate distribution</span>
+			</div>
+			<div id="autoqms-chart-inspections" class="autoqms-chart-box"></div>
+		</div>
+		<div class="autoqms-panel">
+			<div class="autoqms-panel-header">
+				<h4>Non-Conformances by Severity</h4>
+				<span class="text-muted small">NCR &amp; CAPA risk profile</span>
+			</div>
+			<div id="autoqms-chart-ncrs" class="autoqms-chart-box"></div>
+		</div>
+	</div>
+
+	<div class="autoqms-tables-grid">
+		<div class="autoqms-panel">
+			<div class="autoqms-panel-header">
+				<h4>Open Non-Conformances (CAPA)</h4>
+				<a href="/desk/qms-non-conformance" class="small">View All &rarr;</a>
+			</div>
+			<div id="autoqms-table-ncrs" class="autoqms-table-wrap"></div>
+		</div>
+		<div class="autoqms-panel">
+			<div class="autoqms-panel-header">
+				<h4>Recent Quality Inspections</h4>
+				<a href="/desk/qms-inspection" class="small">View All &rarr;</a>
+			</div>
+			<div id="autoqms-table-inspections" class="autoqms-table-wrap"></div>
+		</div>
+	</div>
+</div>

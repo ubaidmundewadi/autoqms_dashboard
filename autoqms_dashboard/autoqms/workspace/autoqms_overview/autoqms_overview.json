@@ -1,0 +1,91 @@
+{
+ "charts": [
+  {
+   "chart_name": "Inspections by Status",
+   "label": "Inspections by Status"
+  },
+  {
+   "chart_name": "NCRs by Severity",
+   "label": "NCRs by Severity"
+  },
+  {
+   "chart_name": "Monthly Inspection Trend",
+   "label": "Monthly Inspection Trend"
+  },
+  {
+   "chart_name": "Audit Compliance Trend",
+   "label": "Audit Compliance Trend"
+  }
+ ],
+ "content": "[{\"id\":\"hdr-kpis\",\"type\":\"header\",\"data\":{\"text\":\"<span class=\\\"h4\\\"><b>AUTOQMS Key Performance Indicators</b></span>\",\"col\":12}},{\"id\":\"nc-insp\",\"type\":\"number_card\",\"data\":{\"number_card_name\":\"Total QMS Inspections\",\"col\":3}},{\"id\":\"nc-ncr\",\"type\":\"number_card\",\"data\":{\"number_card_name\":\"Open Non-Conformances\",\"col\":3}},{\"id\":\"nc-crit\",\"type\":\"number_card\",\"data\":{\"number_card_name\":\"Critical Open NCRs\",\"col\":3}},{\"id\":\"nc-aud\",\"type\":\"number_card\",\"data\":{\"number_card_name\":\"Completed QMS Audits\",\"col\":3}},{\"id\":\"hdr-charts\",\"type\":\"header\",\"data\":{\"text\":\"<span class=\\\"h4\\\"><b>Quality Analytics &amp; Trends</b></span>\",\"col\":12}},{\"id\":\"ch-insp-status\",\"type\":\"chart\",\"data\":{\"chart_name\":\"Inspections by Status\",\"col\":6}},{\"id\":\"ch-ncr-sev\",\"type\":\"chart\",\"data\":{\"chart_name\":\"NCRs by Severity\",\"col\":6}},{\"id\":\"ch-insp-trend\",\"type\":\"chart\",\"data\":{\"chart_name\":\"Monthly Inspection Trend\",\"col\":6}},{\"id\":\"ch-aud-trend\",\"type\":\"chart\",\"data\":{\"chart_name\":\"Audit Compliance Trend\",\"col\":6}},{\"id\":\"hdr-links\",\"type\":\"header\",\"data\":{\"text\":\"<span class=\\\"h4\\\"><b>Quick Navigation</b></span>\",\"col\":12}},{\"id\":\"sc-exec\",\"type\":\"shortcut\",\"data\":{\"shortcut_name\":\"Executive Dashboard\",\"col\":3}},{\"id\":\"sc-insp\",\"type\":\"shortcut\",\"data\":{\"shortcut_name\":\"QMS Inspection\",\"col\":3}},{\"id\":\"sc-ncr\",\"type\":\"shortcut\",\"data\":{\"shortcut_name\":\"QMS Non Conformance\",\"col\":3}},{\"id\":\"sc-aud\",\"type\":\"shortcut\",\"data\":{\"shortcut_name\":\"QMS Audit\",\"col\":3}}]",
+ "creation": "2026-12-05 10:00:00.000000",
+ "docstatus": 0,
+ "doctype": "Workspace",
+ "for_user": "",
+ "hide_custom": 0,
+ "icon": "shield-check",
+ "idx": 1,
+ "indicator_color": "blue",
+ "is_hidden": 0,
+ "label": "AUTOQMS Overview",
+ "links": [],
+ "modified": "2026-12-05 10:00:00.000000",
+ "modified_by": "Administrator",
+ "module": "AUTOQMS",
+ "name": "AUTOQMS Overview",
+ "number_cards": [
+  {
+   "label": "Total QMS Inspections",
+   "number_card_name": "Total QMS Inspections"
+  },
+  {
+   "label": "Open Non-Conformances",
+   "number_card_name": "Open Non-Conformances"
+  },
+  {
+   "label": "Critical Open NCRs",
+   "number_card_name": "Critical Open NCRs"
+  },
+  {
+   "label": "Completed QMS Audits",
+   "number_card_name": "Completed QMS Audits"
+  }
+ ],
+ "owner": "Administrator",
+ "parent_page": "",
+ "public": 1,
+ "quick_lists": [],
+ "roles": [],
+ "sequence_id": 1.0,
+ "shortcuts": [
+  {
+   "color": "Blue",
+   "doc_view": "List",
+   "label": "Executive Dashboard",
+   "link_to": "autoqms-executive-dashboard",
+   "type": "Page"
+  },
+  {
+   "color": "Green",
+   "doc_view": "List",
+   "label": "QMS Inspection",
+   "link_to": "QMS Inspection",
+   "type": "DocType"
+  },
+  {
+   "color": "Orange",
+   "doc_view": "List",
+   "label": "QMS Non Conformance",
+   "link_to": "QMS Non Conformance",
+   "type": "DocType"
+  },
+  {
+   "color": "Cyan",
+   "doc_view": "List",
+   "label": "QMS Audit",
+   "link_to": "QMS Audit",
+   "type": "DocType"
+  }
+ ],
+ "title": "AUTOQMS Overview"
+}

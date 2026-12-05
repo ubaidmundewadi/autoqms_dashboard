@@ -1,0 +1,48 @@
+{
+  "app": {
+    "name": "autoqms_dashboard",
+    "version": "0.1.0",
+    "mode": "standalone"
+  },
+  "frappe": {
+    "major_version": 16,
+    "pinned_version": "16.63.1",
+    "git_repository": "https://github.com/frappe/frappe.git",
+    "git_tag": "v16.63.1",
+    "git_branch": "version-16",
+    "pyproject_specifier": ">=16.63.1,<17.0.0"
+  },
+  "setup_requirements": {
+    "os": "macOS (local development only)",
+    "python": {
+      "required": "3.14",
+      "brew_formula": "python@3.14",
+      "pyproject_constraint": ">=3.14,<3.15"
+    },
+    "nodejs": {
+      "required": "24",
+      "brew_formula": "node@24",
+      "companion_autoqms_app_runtime": "24.19"
+    },
+    "package_manager_js": {
+      "required": "yarn 1.22+",
+      "brew_formula": "yarn"
+    },
+    "database": {
+      "engine": "MariaDB",
+      "required": "11.8",
+      "brew_formula": "mariadb@11.8",
+      "charset": "utf8mb4",
+      "collation": "utf8mb4_unicode_ci"
+    },
+    "cache_and_queue": {
+      "engine": "Redis or Valkey",
+      "required": "6+",
+      "brew_formula": "redis"
+    },
+    "bench_cli": {
+      "package": "frappe-bench",
+      "install_via": "pipx install frappe-bench --python python3.14"
+    }
+  }
+}

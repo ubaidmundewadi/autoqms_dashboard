@@ -1,0 +1,181 @@
+{
+ "actions": [],
+ "allow_rename": 0,
+ "autoname": "field:audit_code",
+ "creation": "2026-12-05 10:00:00.000000",
+ "doctype": "DocType",
+ "engine": "InnoDB",
+ "field_order": [
+  "section_audit",
+  "audit_code",
+  "audit_title",
+  "audit_standard",
+  "status",
+  "column_break_audit",
+  "department",
+  "lead_auditor",
+  "scheduled_date",
+  "completed_date",
+  "section_results",
+  "compliance_score",
+  "findings_count",
+  "column_break_ext",
+  "external_id",
+  "section_summary",
+  "summary"
+ ],
+ "fields": [
+  {
+   "fieldname": "section_audit",
+   "fieldtype": "Section Break",
+   "label": "Audit Details"
+  },
+  {
+   "fieldname": "audit_code",
+   "fieldtype": "Data",
+   "in_list_view": 1,
+   "label": "Audit Code",
+   "reqd": 1,
+   "unique": 1
+  },
+  {
+   "fieldname": "audit_title",
+   "fieldtype": "Data",
+   "in_list_view": 1,
+   "label": "Audit Title",
+   "reqd": 1
+  },
+  {
+   "default": "ISO 9001:2015",
+   "fieldname": "audit_standard",
+   "fieldtype": "Select",
+   "in_list_view": 1,
+   "in_standard_filter": 1,
+   "label": "Standard",
+   "options": "ISO 9001:2015\nIATF 16949\nInternal SOP\nSupplier Audit",
+   "reqd": 1
+  },
+  {
+   "default": "Scheduled",
+   "fieldname": "status",
+   "fieldtype": "Select",
+   "in_list_view": 1,
+   "in_standard_filter": 1,
+   "label": "Status",
+   "options": "Scheduled\nIn Progress\nCompleted\nCancelled",
+   "reqd": 1
+  },
+  {
+   "fieldname": "column_break_audit",
+   "fieldtype": "Column Break"
+  },
+  {
+   "default": "Quality Assurance",
+   "fieldname": "department",
+   "fieldtype": "Data",
+   "in_list_view": 1,
+   "in_standard_filter": 1,
+   "label": "Department",
+   "reqd": 1
+  },
+  {
+   "fieldname": "lead_auditor",
+   "fieldtype": "Data",
+   "label": "Lead Auditor"
+  },
+  {
+   "default": "Today",
+   "fieldname": "scheduled_date",
+   "fieldtype": "Date",
+   "label": "Scheduled Date",
+   "reqd": 1
+  },
+  {
+   "fieldname": "completed_date",
+   "fieldtype": "Date",
+   "label": "Completed Date"
+  },
+  {
+   "fieldname": "section_results",
+   "fieldtype": "Section Break",
+   "label": "Results & Compliance"
+  },
+  {
+   "default": "0",
+   "fieldname": "compliance_score",
+   "fieldtype": "Percent",
+   "in_list_view": 1,
+   "label": "Compliance Score (%)"
+  },
+  {
+   "default": "0",
+   "fieldname": "findings_count",
+   "fieldtype": "Int",
+   "label": "Findings Count",
+   "non_negative": 1
+  },
+  {
+   "fieldname": "column_break_ext",
+   "fieldtype": "Column Break"
+  },
+  {
+   "description": "Optional unique identifier from the external Node.js/Express AUTOQMS backend.",
+   "fieldname": "external_id",
+   "fieldtype": "Data",
+   "label": "External Reference ID",
+   "unique": 1
+  },
+  {
+   "fieldname": "section_summary",
+   "fieldtype": "Section Break",
+   "label": "Audit Summary"
+  },
+  {
+   "fieldname": "summary",
+   "fieldtype": "Small Text",
+   "label": "Summary"
+  }
+ ],
+ "index_web_pages_for_search": 1,
+ "links": [],
+ "modified": "2026-12-05 10:00:00.000000",
+ "modified_by": "Administrator",
+ "module": "AUTOQMS",
+ "name": "QMS Audit",
+ "naming_rule": "By fieldname",
+ "owner": "Administrator",
+ "permissions": [
+  {
+   "create": 1,
+   "delete": 1,
+   "email": 1,
+   "export": 1,
+   "print": 1,
+   "read": 1,
+   "report": 1,
+   "role": "System Manager",
+   "share": 1,
+   "write": 1
+  }
+ ],
+ "sort_field": "scheduled_date",
+ "sort_order": "DESC",
+ "states": [
+  {
+   "color": "Green",
+   "title": "Completed"
+  },
+  {
+   "color": "Blue",
+   "title": "In Progress"
+  },
+  {
+   "color": "Orange",
+   "title": "Scheduled"
+  },
+  {
+   "color": "Gray",
+   "title": "Cancelled"
+  }
+ ]
+}
