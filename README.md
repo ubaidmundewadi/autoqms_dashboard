@@ -2,6 +2,9 @@
 
 A standalone **Automated Quality Management System (AUTOQMS)** dashboard built on **Frappe Framework v16** (`v16.63.1`), designed to run independently on macOS and integrate later via REST APIs with a separate **Node.js 24.19 / Express** AUTOQMS backend.
 
+<img width="1920" height="1015" alt="image" src="https://github.com/user-attachments/assets/16ec0934-8a61-4a25-b887-aec2224dc464" />
+
+
 ---
 
 ## 1. Key Concepts
