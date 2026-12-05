@@ -60,11 +60,14 @@ Out of the box, the app runs **100% standalone** with zero dependency on the Nod
 .
 ├── README.md
 ├── SETUP_MACOS.md                  # Detailed macOS installation & troubleshooting guide
+├── SETUP_WINDOWS.md                # Windows local setup guide (WSL2 + Ubuntu 24.04 LTS)
 ├── pyproject.toml                  # Python 3.14 + Frappe >=16.63.1,<17.0.0 constraints
 ├── apps.json                       # Bench app manifest pinning frappe tag v16.63.1
 ├── frappe-version.lock.json        # Machine-readable runtime & Frappe version lockfile
 ├── scripts/
 │   ├── setup_macos.sh              # Automated macOS local setup script
+│   ├── setup_windows.ps1           # Windows PowerShell launcher (invokes WSL2 setup)
+│   ├── setup_windows_wsl.sh        # Automated WSL2 Ubuntu 24.04 setup script
 │   └── validate_app.py             # Offline Python 3.14 syntax & metadata validator
 └── autoqms_dashboard/
     ├── hooks.py                    # App metadata, v16 add_to_apps_screen, scheduler, after_install
@@ -90,11 +93,12 @@ Out of the box, the app runs **100% standalone** with zero dependency on the Nod
 
 ---
 
-## 5. How to Run Locally on macOS
+## 5. How to Run Locally (macOS & Windows)
 
-See **[SETUP_MACOS.md](SETUP_MACOS.md)** for full manual steps & troubleshooting, or run the automated setup script from the cloned repository directory:
+- **macOS:** See **[SETUP_MACOS.md](SETUP_MACOS.md)** or run `./scripts/setup_macos.sh`.
+- **Windows (via WSL2 Ubuntu 24.04):** See **[SETUP_WINDOWS.md](SETUP_WINDOWS.md)** or run `.\scripts\setup_windows.ps1` in PowerShell.
 
-### Step 1: Run Setup Script
+### macOS Quick Start
 
 ```bash
 chmod +x scripts/setup_macos.sh
